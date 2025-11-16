@@ -88,7 +88,7 @@ const SidebarContent = () => {
       <Divider sx={{ background: theme.colors.alpha.trueWhite[10] }} />
       <FlexBox justifyCenter alignCenter height="60px">
         <Line small medium secondary>
-          Build: {formattedDate}
+          Surani Tech inside — don’t worry, it’s safe. Probably. 😅 
         </Line>
       </FlexBox>
     </>
